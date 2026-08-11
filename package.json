@@ -1,0 +1,31 @@
+{
+  "name": "ctttc",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n web,ws -c cyan,magenta \"vite\" \"node server/ws-relay.mjs\"",
+    "dev:web": "vite",
+    "dev:ws": "node server/ws-relay.mjs",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "test:modem": "vite-node scripts/roundtrip.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.40",
+    "vue-router": "^4.6.4",
+    "ws": "^8.21.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "@vue/tsconfig": "^0.9.1",
+    "concurrently": "^10.0.4",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0",
+    "vite-node": "^6.0.0",
+    "vue-tsc": "^3.3.8"
+  }
+}
