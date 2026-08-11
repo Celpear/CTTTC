@@ -1,5 +1,7 @@
 # CTTTC — Control To Tone To Control
 
+![CTTTC preview](assets/preview.png)
+
 **CTTTC** stands for **Control To Tone To Control**: operator commands become audio tones, then tones become control again on the vehicle side.
 
 Browser demo for sending **RC / UGV control frames as audio** — designed so the same tones could ride a **telephone line**, an acoustic air gap (speaker → mic), or a radio audio channel.
