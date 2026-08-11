@@ -105,4 +105,4 @@ server/
 
 ---
 
-Powered by [www.tealmesh.app](https://www.tealmesh.app) — stay connected.
+Powered by [tealmesh.app](https://tealmesh.app) — stay connected.
